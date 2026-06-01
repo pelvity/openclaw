@@ -1,0 +1,12 @@
+{
+  "active_plan": "/home/pelvity/personal/openclaw/.sisyphus/plans/tutor-agent-setup.md",
+  "started_at": "2026-05-30T22:03:08.282Z",
+  "session_ids": [
+    "ses_18aa58d2effe5mifI1KA6A01TU"
+  ],
+  "session_origins": {
+    "ses_18aa58d2effe5mifI1KA6A01TU": "direct"
+  },
+  "plan_name": "tutor-agent-setup",
+  "agent": "atlas"
+}
